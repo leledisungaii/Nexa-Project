@@ -1,0 +1,14 @@
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\bin\Debug\net9.0\ChatServer.exe
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\bin\Debug\net9.0\ChatServer.deps.json
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\bin\Debug\net9.0\ChatServer.runtimeconfig.json
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\bin\Debug\net9.0\ChatServer.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\bin\Debug\net9.0\ChatServer.pdb
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.AssemblyInfoInputs.cache
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.AssemblyInfo.cs
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.csproj.CoreCompileInputs.cache
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\refint\ChatServer.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.pdb
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ChatServer.genruntimeconfig.cache
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatServer\obj\Debug\net9.0\ref\ChatServer.dll

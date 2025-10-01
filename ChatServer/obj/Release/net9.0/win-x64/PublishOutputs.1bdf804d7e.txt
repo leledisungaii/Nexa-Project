@@ -1,0 +1,2 @@
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatServer\ChatServer.pdb
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatServer\ChatServer.exe
