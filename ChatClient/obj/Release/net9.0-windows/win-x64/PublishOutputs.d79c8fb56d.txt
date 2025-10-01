@@ -1,0 +1,7 @@
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\Nexa.pdb
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\D3DCompiler_47_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\PenImc_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\PresentationNative_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\vcruntime140_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\wpfgfx_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\ChatClient\publish\Nexa.exe

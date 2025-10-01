@@ -1,0 +1,7 @@
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\ChatClient.pdb
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\D3DCompiler_47_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\PenImc_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\PresentationNative_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\vcruntime140_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\wpfgfx_cor3.dll
+C:\Users\MSI-PC\Documents\PENUGASAN\Pemrograman Jaringan Komputer\Aplikasi Chat Kelompok\publish\ChatClient\ChatClient.exe
